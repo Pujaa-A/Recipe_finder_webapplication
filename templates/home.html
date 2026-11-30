@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>recipe</title>
+    <link rel="stylesheet" href="/static/home.css">
+
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="navbar">
+           <img class="logo"  src="/static/c.png">
+           <h2>Meal finder</h2>
+             <ul >
+            <li><a class="active" href="{{url_for('home')}}">Home</a></li>
+            <li><a href="{{url_for('about')}}">About</a></li>
+            
+                <li><a href="{{url_for('login')}}">Login</a></li>
+            <li><a href="{{url_for('register')}}">Register</a></li>
+            <li><a href="{{url_for('logout')}}">Logout</a></li>
+  
+           </ul>
+          
+            
+        </nav>
+        <div class="center">
+            <h1>welcome to Meal finder</h1><br><br>
+            <div class="button">
+                <a href="{{url_for('index')}}"><button>search your food here</button></a>
+            </div>
+        </div>
+          
+    </div>
+
+    
+</body>
+</html>

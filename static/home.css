@@ -1,0 +1,103 @@
+*{
+    padding:0;
+    margin:0;
+}
+.wrapper{
+    
+    width:100%;
+    background:linear-gradient(to top,rgba(0,0,0,0.6)50%,rgb(0,0,0,0.6)50%),url(kitchen4.jpg);
+    background-position:center;
+    background-size:cover;
+    height:100vh;
+
+}
+body{
+background-image:url("kitchen4.jpg");
+background-size:100%;}
+
+
+.navbar{
+    height: 80px;
+    width: 100%;
+    background: rgb(51, 161, 11);
+}
+.logo{
+    width: 60px;
+    height: auto;
+    padding: 0 60px;
+    padding-right: 5px;
+    padding-top: 0px;
+}
+.navbar h2{
+   
+    color:white;
+    font-size: 40px;
+    display:inline-block;
+    line-height: 100px;
+}
+.navbar ul{
+    float:right;
+    margin-right: 70px;
+    
+}
+.navbar li{
+    list-style: none;
+   
+     margin: 0 8px;
+    display:inline-block;
+    line-height: 80px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding:6px 30px;
+    font-family: 'roboto',sans-serif;
+}
+.navbar ul li a.active,
+.navbar ul li a:hover{
+    background: rgb(255, 0, 0);
+    border-radius: 8px;
+   
+
+}
+.wrapper .center{
+
+    position:absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+
+    font-family: sans-serif;
+    user-select: none;
+}
+.center h1{
+    color:white;
+    font-size: 60px;
+    font-weight: bold;
+    width:800px;
+    text-align: center;
+}
+button{
+    margin: 35px 280px;
+    height: 60px;
+    width: 250px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white; 
+    background: rgb(51, 161, 11);
+    border: 1px solid black;
+    outline:none;
+    cursor:pointer;
+    border-radius: 20px;
+     
+    transition: 0.2s ease;
+
+
+
+}
+button:hover{
+    background: red;
+      transform: scale(1.15);
+
+}

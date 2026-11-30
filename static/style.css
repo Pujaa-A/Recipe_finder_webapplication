@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+width:100%;
+    background:linear-gradient(to top,rgba(0,0,0,0.6)50%,rgb(0,0,0,0.6)50%),url(https://png.pngtree.com/background/20210710/original/pngtree-black-meat-western-food-banner-background-picture-image_1013905.jpghttps://img.freepik.com/free-photo/ingredients-cooking-pasta-wooden-background_23-2147925943.jpg://static.vecteezy.com/system/resources/thumbnails/006/823/956/small/seamless-cafe-pattern-doodle-with-cafe-icons-on-black-background-vintage-coffe-shop-icons-sweet-elements-background-for-your-project-menu-cafe-shop-free-vector.jpghttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEH7RosbQMszR6ypXoRyHYsUAcoNcRH1Wa4g&shttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEH7RosbQMszR6ypXoRyHYsUAcoNcRH1Wa4g&s   );
+    background-position:center;
+    background-size:cover;
+        background-color: #f4f4f4;
+}
+
+body{
+background-image:url("kitchen4.jpg");
+background:linear-gradient(to top,rgba(0,0,0,0.6)50%,rgb(0,0,0,0.6)50%),url(kitchen4.jpg);
+background-size:100%;
+    height:100vh;}
+
+
+
+.form-container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #3a3434;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+a button{
+    width:250px;
+    height:40px ;
+    font-size: 18px;
+    font-weight: bold;
+    background: green;
+    border-radius: 10px;
+    color: white;
+    float:right;
+    margin-right: 3%;
+    margin-top: 10px;
+   
+    
+
+}
+button:hover{
+    background: red;
+}

@@ -1,0 +1,43 @@
+body{
+background-image:url("/static/kitchen1.jpg");
+background-attachment: fixed;
+background-size:100%;}
+p,ul{font-size:22px;
+margin-left:50%;
+color:white;
+font-style:italic;
+line-height: 35px;
+
+
+}
+h2{color:orange;
+margin-left:50%;}
+h3{color:cyan;
+margin-left:50%;}
+/*ul{
+color:white;;
+margin-left:50%;
+font-size:22px;
+}*/
+a{float:right;
+color:cyan;
+padding-right:15%;
+margin-top: 25px;
+
+font-size:27px;}
+button{
+    width:200px;
+    height:40px ;
+    font-size: 18px;
+    font-weight: bold;
+    background: green;
+    border-radius: 10px;
+    color: white;
+  
+ position:fixed;
+  
+   
+}
+button:hover{
+    background: red;
+}
